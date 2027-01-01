@@ -20,11 +20,11 @@ use crate::runs::{self, EvalCase, Run, Signature};
 
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 
-pub const GOOD: Color32 = Color32::from_rgb(64, 168, 96);
-pub const BAD: Color32 = Color32::from_rgb(220, 80, 72);
-pub const WARN: Color32 = Color32::from_rgb(214, 148, 40);
-pub const ACCENT: Color32 = Color32::from_rgb(86, 148, 232);
-pub const MUTED: Color32 = Color32::from_rgb(128, 136, 146);
+pub const GOOD: Color32 = industrial_egui_theme::colors::GREEN;
+pub const BAD: Color32 = industrial_egui_theme::colors::RED;
+pub const WARN: Color32 = industrial_egui_theme::colors::AMBER;
+pub const ACCENT: Color32 = industrial_egui_theme::colors::CYAN;
+pub const MUTED: Color32 = industrial_egui_theme::colors::MUTED;
 
 /// How many run columns the matrix draws at most.
 pub const MAX_COLUMNS: usize = 40;

@@ -1,9 +1,10 @@
 [package]
 name = "eval-workbench"
-version = "0.2.1"
+version = "0.3.0"
 edition = "2024"
 
 [dependencies]
+industrial-egui-theme = { path = "../industrial-egui-theme", version = "0.1.0" }
 dirs = "7.0.0"
 eframe = "0.38.1"
 egui_extras = "0.38.1"

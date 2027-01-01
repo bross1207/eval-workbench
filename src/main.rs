@@ -63,5 +63,12 @@ fn main() -> eframe::Result {
             .with_min_inner_size([1100.0, 680.0]),
         ..Default::default()
     };
-    eframe::run_native("Eval Workbench", options, Box::new(move |_cc| Ok(Box::new(WorkbenchApp::new(config)))))
+    eframe::run_native(
+        "Eval Workbench",
+        options,
+        Box::new(move |cc| {
+            industrial_egui_theme::apply(&cc.egui_ctx);
+            Ok(Box::new(WorkbenchApp::new(config)))
+        }),
+    )
 }

@@ -219,3 +219,13 @@ an eval set, and grades individual eval outputs.
 - Separate grades per criterion, to match a judge that grades two things
 - A second grader, and agreement between people
 - Retire a saturated case, or promote a collected one, from inside the app
+
+## Shared desktop theme
+
+The app uses the Industrial palette and widget style from the shared crate.
+
+The source build uses the local `industrial-egui-theme` crate. Place its source
+folder as a sibling of this project (for example, `~/dev/industrial-egui-theme`)
+before running Cargo or the macOS bundle script. The compiled app includes
+the theme; end users of built binaries do not need the crate. The shared crate
+has not yet been published to a registry.

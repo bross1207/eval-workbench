@@ -1067,12 +1067,13 @@ dependencies = [
 
 [[package]]
 name = "eval-workbench"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "dirs",
  "eframe",
  "egui_extras",
  "egui_plot",
+ "industrial-egui-theme",
  "rfd",
  "serde",
  "serde_json",
@@ -1637,6 +1638,13 @@ checksum = "79f7d9f3c5adb32b20c91a75e49ba642d67cf8a0c3df7432e685f2bfefa14b78"
 dependencies = [
  "equivalent",
  "hashbrown 0.17.2",
+]
+
+[[package]]
+name = "industrial-egui-theme"
+version = "0.1.2"
+dependencies = [
+ "egui",
 ]
 
 [[package]]

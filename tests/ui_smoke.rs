@@ -69,6 +69,7 @@ fn open(folder: &Path) -> WorkbenchApp {
 fn every_tab_draws_and_the_history_reads_right() {
     let folder = runs_folder("tabs");
     let ctx = egui::Context::default();
+    industrial_egui_theme::apply(&ctx);
     let mut app = open(&folder);
     assert_eq!(app.runs().len(), 4);
     assert_eq!(app.key().map(|k| (k.solution.as_str(), k.dataset.as_str())), Some(("docs", "golden")));
@@ -91,6 +92,7 @@ fn every_tab_draws_and_the_history_reads_right() {
 fn grading_is_saved_and_follows_the_exact_output() {
     let folder = runs_folder("grading");
     let ctx = egui::Context::default();
+    industrial_egui_theme::apply(&ctx);
     let mut app = open(&folder);
     let latest = app.history().unwrap().columns.last().unwrap().run;
 
@@ -132,6 +134,7 @@ fn grading_is_saved_and_follows_the_exact_output() {
 #[test]
 fn an_empty_or_missing_folder_shows_a_message() {
     let ctx = egui::Context::default();
+    industrial_egui_theme::apply(&ctx);
     let folder = std::env::temp_dir().join(format!("ew-ui-missing-{}", std::process::id()));
     let mut app = open(&folder);
     assert!(app.history().is_none());
@@ -170,6 +173,7 @@ fn a_matrix_row_takes_a_click_anywhere_along_it() {
     let folder = runs_folder("pointer");
     let mut app = open(&folder);
     let ctx = egui::Context::default();
+    industrial_egui_theme::apply(&ctx);
     app.tab = Tab::Matrix;
     frame(&ctx, &mut app);
     frame(&ctx, &mut app);
